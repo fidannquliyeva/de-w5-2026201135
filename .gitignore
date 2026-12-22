@@ -1,0 +1,11 @@
+.venv/
+.DS_Store
+trips_*/
+zones_*.csv
+lake/
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+__pycache__/
+*.pdf
