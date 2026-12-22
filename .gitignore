@@ -9,3 +9,4 @@ derby.log
 .ipynb_checkpoints/
 __pycache__/
 *.pdf
+spark-events/
